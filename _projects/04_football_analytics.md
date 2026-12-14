@@ -168,3 +168,32 @@ Phase 1 (fans against no fans) is built. Results and charts will be added here.
 ### Stack
 
 Python, pandas, Plotly.
+
+{% comment %} hidden for now: remove this comment tag and its closing endcomment tag to show the section {% endcomment %}
+{% comment %}
+
+## 5. Bogey team finder
+
+**Status:** live, refreshed every week.
+
+### The question
+
+Every fan has a bogey team: the opponent their club always seems to struggle against. I wanted to find each club's bogey from the results, judged against what the club _should_ have got in each match, not just by wins and losses.
+
+### Method
+
+- Every league match since 1888-89 (212,897) and every FA Cup, League Cup, EFL Trophy and play-off match between league clubs (25,905), from engsoccerdata, football-data.co.uk and Wikipedia.
+- Elo ratings across the whole history, with home advantage fitted per decade and a separate factor for each cup, because favourites under-perform their ratings in cup ties.
+- For each match, the points a club was expected to take minus the points it took: its points shortfall. A club's bogey score against an opponent is the total of those shortfalls.
+
+### Findings so far
+
+Across every pair of clubs, results against one opponent do not depart from Elo's expectation by more than chance would give. So a bogey team records where a club has dropped points, not where it will drop them next. Tottenham have dropped 33 more points against Chelsea than Elo expected, over 182 meetings.
+
+Explore every club at the [bogey team finder](https://mbarnfield63.github.io/EFL_bogey_team/). The code is public at [EFL_bogey_team](https://github.com/mbarnfield63/EFL_bogey_team).
+
+### Stack
+
+Python, pandas, vanilla JavaScript, GitHub Actions.
+
+{% endcomment %}
