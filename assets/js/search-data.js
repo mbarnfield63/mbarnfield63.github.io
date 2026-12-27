@@ -59,7 +59,7 @@ ninja.data = [{
             window.location.href = "/cv/";
           },
         },{id: "nav-bowling",
-          title: "bowling",
+          title: "Bowling",
           description: "Scores and stats from our bowling nights.",
           section: "Navigation",
           handler: () => {
@@ -125,6 +125,11 @@ ninja.data = [{
           description: "How I run AI coding agents day to day, from one agent per project to an orchestrator with many workers, written up as a living guide.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/07_ai_toolkit/";
+            },},{id: "projects-bowling",
+          title: 'Bowling',
+          description: "Scores and stats from bowling nights with friends. A leaderboard, a page for each player and a scoreboard for every game, read from photos of the lane screens.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/08_bowling/";
             },},{
         id: 'social-email',
         title: 'email',
