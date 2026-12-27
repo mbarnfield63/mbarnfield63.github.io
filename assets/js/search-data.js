@@ -58,6 +58,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
+        },{id: "nav-bowling",
+          title: "bowling",
+          description: "Scores and stats from our bowling nights.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/bowling/";
+          },
         },{id: "news-paper-exomol-line-lists-for-12-co-isotopologues-mnras-2025",
           title: 'Paper: ExoMol line lists for 12 CO₂ isotopologues (MNRAS, 2025)',
           description: "",
