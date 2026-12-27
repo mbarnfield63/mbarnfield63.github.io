@@ -1,251 +1,251 @@
 {
- "games_total": 13,
- "leaderboard": [
-  {
-   "id": "BD",
-   "initials": "BD",
-   "games": 13,
-   "average": 140.6,
-   "high": 175,
-   "strike_rate": 21,
-   "qualified": true,
-   "form": 142.7,
-   "wins": 6
-  },
-  {
-   "id": "JA",
-   "initials": "JA",
-   "games": 4,
-   "average": 136.2,
-   "high": 150,
-   "strike_rate": 24,
-   "qualified": true,
-   "form": 136.2,
-   "wins": 1
-  },
-  {
-   "id": "MB",
-   "initials": "MB",
-   "games": 9,
-   "average": 128.7,
-   "high": 162,
-   "strike_rate": 16,
-   "qualified": true,
-   "form": 128.7,
-   "wins": 3
-  },
-  {
-   "id": "TC",
-   "initials": "TC",
-   "games": 8,
-   "average": 128.1,
-   "high": 163,
-   "strike_rate": 15,
-   "qualified": true,
-   "form": 128.1,
-   "wins": 3
-  },
-  {
-   "id": "SD",
-   "initials": "SD",
-   "games": 7,
-   "average": 106.7,
-   "high": 124,
-   "strike_rate": 14,
-   "qualified": true,
-   "form": 106.7,
-   "wins": 0
-  },
-  {
-   "id": "EE",
-   "initials": "EE",
-   "games": 1,
-   "average": 128.0,
-   "high": 128,
-   "strike_rate": 0,
-   "qualified": false,
-   "form": 128.0,
-   "wins": 0
-  },
-  {
-   "id": "NB",
-   "initials": "NB",
-   "games": 2,
-   "average": 113.5,
-   "high": 139,
-   "strike_rate": 5,
-   "qualified": false,
-   "form": 113.5,
-   "wins": 0
-  },
-  {
-   "id": "AC",
-   "initials": "AC",
-   "games": 1,
-   "average": 80.0,
-   "high": 80,
-   "strike_rate": 0,
-   "qualified": false,
-   "form": 80.0,
-   "wins": 0
-  }
- ],
- "records": {
-  "high_game": {
-   "value": 175,
-   "id": "BD",
-   "code": "261216a"
-  },
-  "longest_run": {
-   "value": 3,
-   "id": "JA",
-   "code": "260103"
-  },
-  "most_strikes": {
-   "value": 5,
-   "id": "BD",
-   "code": "260503"
-  },
-  "best_night": {
-   "value": 558,
-   "id": "TC",
-   "date": "2026-12-22"
-  }
- },
- "nights": [
-  {
-   "date": "2026-12-22",
-   "label": "22 Dec 2026",
-   "venue": "Kingston Tenpin",
-   "games": [
+  "games_total": 13,
+  "leaderboard": [
     {
-     "code": "261222a",
-     "winner": "TC",
-     "top": 140,
-     "players": 2
+      "id": "BD",
+      "initials": "BD",
+      "games": 13,
+      "average": 140.6,
+      "high": 175,
+      "strike_rate": 21,
+      "qualified": true,
+      "form": 142.7,
+      "wins": 6
     },
     {
-     "code": "261222b",
-     "winner": "TC",
-     "top": 163,
-     "players": 2
+      "id": "JA",
+      "initials": "JA",
+      "games": 4,
+      "average": 136.2,
+      "high": 150,
+      "strike_rate": 24,
+      "qualified": true,
+      "form": 136.2,
+      "wins": 1
     },
     {
-     "code": "261222c",
-     "winner": "BD",
-     "top": 135,
-     "players": 2
+      "id": "MB",
+      "initials": "MB",
+      "games": 9,
+      "average": 128.7,
+      "high": 162,
+      "strike_rate": 16,
+      "qualified": true,
+      "form": 128.7,
+      "wins": 3
     },
     {
-     "code": "261222d",
-     "winner": "TC",
-     "top": 147,
-     "players": 2
-    }
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "label": "16 Dec 2026",
-   "venue": "Kingston Tenpin",
-   "games": [
-    {
-     "code": "261216a",
-     "winner": "BD",
-     "top": 175,
-     "players": 4
+      "id": "TC",
+      "initials": "TC",
+      "games": 8,
+      "average": 128.1,
+      "high": 163,
+      "strike_rate": 15,
+      "qualified": true,
+      "form": 128.1,
+      "wins": 3
     },
     {
-     "code": "261216b",
-     "winner": "BD",
-     "top": 151,
-     "players": 4
+      "id": "SD",
+      "initials": "SD",
+      "games": 7,
+      "average": 106.7,
+      "high": 124,
+      "strike_rate": 14,
+      "qualified": true,
+      "form": 106.7,
+      "wins": 0
     },
     {
-     "code": "261216c",
-     "winner": "MB",
-     "top": 131,
-     "players": 4
-    }
-   ]
-  },
-  {
-   "date": "2026-10-02",
-   "label": "2 Oct 2026",
-   "venue": "Kingston Tenpin",
-   "games": [
+      "id": "EE",
+      "initials": "EE",
+      "games": 1,
+      "average": 128.0,
+      "high": 128,
+      "strike_rate": 0,
+      "qualified": false,
+      "form": 128.0,
+      "wins": 0
+    },
     {
-     "code": "261002",
-     "winner": "BD",
-     "top": 159,
-     "players": 2
-    }
-   ]
-  },
-  {
-   "date": "2026-05-03",
-   "label": "3 May 2026",
-   "venue": "Kingston Tenpin",
-   "games": [
+      "id": "NB",
+      "initials": "NB",
+      "games": 2,
+      "average": 113.5,
+      "high": 139,
+      "strike_rate": 5,
+      "qualified": false,
+      "form": 113.5,
+      "wins": 0
+    },
     {
-     "code": "260503",
-     "winner": "BD",
-     "top": 158,
-     "players": 4
+      "id": "AC",
+      "initials": "AC",
+      "games": 1,
+      "average": 80.0,
+      "high": 80,
+      "strike_rate": 0,
+      "qualified": false,
+      "form": 80.0,
+      "wins": 0
     }
-   ]
+  ],
+  "records": {
+    "high_game": {
+      "value": 175,
+      "id": "BD",
+      "code": "261216a"
+    },
+    "longest_run": {
+      "value": 3,
+      "id": "JA",
+      "code": "260103"
+    },
+    "most_strikes": {
+      "value": 5,
+      "id": "BD",
+      "code": "260503"
+    },
+    "best_night": {
+      "value": 558,
+      "id": "TC",
+      "date": "2026-12-22"
+    }
   },
-  {
-   "date": "2026-01-03",
-   "label": "3 Jan 2026",
-   "venue": "Kingston Tenpin",
-   "games": [
+  "nights": [
     {
-     "code": "260103",
-     "winner": "MB",
-     "top": 162,
-     "players": 6
-    }
-   ]
-  },
-  {
-   "date": "2022-02-24",
-   "label": "24 Feb 2022",
-   "venue": "Kingston Tenpin",
-   "games": [
+      "date": "2026-12-22",
+      "label": "22 Dec 2026",
+      "venue": "Kingston Tenpin",
+      "games": [
+        {
+          "code": "261222a",
+          "winner": "TC",
+          "top": 140,
+          "players": 2
+        },
+        {
+          "code": "261222b",
+          "winner": "TC",
+          "top": 163,
+          "players": 2
+        },
+        {
+          "code": "261222c",
+          "winner": "BD",
+          "top": 135,
+          "players": 2
+        },
+        {
+          "code": "261222d",
+          "winner": "TC",
+          "top": 147,
+          "players": 2
+        }
+      ]
+    },
     {
-     "code": "220224",
-     "winner": "MB",
-     "top": 154,
-     "players": 3
-    }
-   ]
-  },
-  {
-   "date": "2019-12-27",
-   "label": "27 Dec 2019",
-   "venue": "Kingston Tenpin",
-   "games": [
+      "date": "2026-12-16",
+      "label": "16 Dec 2026",
+      "venue": "Kingston Tenpin",
+      "games": [
+        {
+          "code": "261216a",
+          "winner": "BD",
+          "top": 175,
+          "players": 4
+        },
+        {
+          "code": "261216b",
+          "winner": "BD",
+          "top": 151,
+          "players": 4
+        },
+        {
+          "code": "261216c",
+          "winner": "MB",
+          "top": 131,
+          "players": 4
+        }
+      ]
+    },
     {
-     "code": "191227",
-     "winner": "BD",
-     "top": 151,
-     "players": 5
-    }
-   ]
-  },
-  {
-   "date": "2019-01-01",
-   "label": "1 Jan 2019",
-   "venue": "Kingston Tenpin",
-   "games": [
+      "date": "2026-10-02",
+      "label": "2 Oct 2026",
+      "venue": "Kingston Tenpin",
+      "games": [
+        {
+          "code": "261002",
+          "winner": "BD",
+          "top": 159,
+          "players": 2
+        }
+      ]
+    },
     {
-     "code": "190101",
-     "winner": "JA",
-     "top": 142,
-     "players": 5
+      "date": "2026-05-03",
+      "label": "3 May 2026",
+      "venue": "Kingston Tenpin",
+      "games": [
+        {
+          "code": "260503",
+          "winner": "BD",
+          "top": 158,
+          "players": 4
+        }
+      ]
+    },
+    {
+      "date": "2026-01-03",
+      "label": "3 Jan 2026",
+      "venue": "Kingston Tenpin",
+      "games": [
+        {
+          "code": "260103",
+          "winner": "MB",
+          "top": 162,
+          "players": 6
+        }
+      ]
+    },
+    {
+      "date": "2022-02-24",
+      "label": "24 Feb 2022",
+      "venue": "Kingston Tenpin",
+      "games": [
+        {
+          "code": "220224",
+          "winner": "MB",
+          "top": 154,
+          "players": 3
+        }
+      ]
+    },
+    {
+      "date": "2019-12-27",
+      "label": "27 Dec 2019",
+      "venue": "Kingston Tenpin",
+      "games": [
+        {
+          "code": "191227",
+          "winner": "BD",
+          "top": 151,
+          "players": 5
+        }
+      ]
+    },
+    {
+      "date": "2019-01-01",
+      "label": "1 Jan 2019",
+      "venue": "Kingston Tenpin",
+      "games": [
+        {
+          "code": "190101",
+          "winner": "JA",
+          "top": 142,
+          "players": 5
+        }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }

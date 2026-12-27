@@ -4,31 +4,75 @@ layout: page
 {% assign p = page.player %}
 {% capture trend %}{"tooltip":{"trigger":"axis"},"legend":{"data":["Score","5-game average"]},"grid":{"left":40,"right":20},"xAxis":{"type":"category","data":{{ p.trend.dates | jsonify }}},"yAxis":{"type":"value","min":50},"series":[{"name":"Score","type":"line","data":{{ p.trend.scores | jsonify }},"symbolSize":8},{"name":"5-game average","type":"line","data":{{ p.trend.rolling | jsonify }},"smooth":true,"showSymbol":false}]}{% endcapture %}
 {% assign base = '/bowling/' | relative_url %}
-<p><a href="{{ base }}">&larr; All bowling</a>{% unless p.qualified %} · <i class="text-muted">provisional: fewer than 3 games</i>{% endunless %}</p>
+<p>
+  <a href="{{ base }}">&larr; All bowling</a>
+  {%- unless p.qualified %}
+    · <i class="text-muted">provisional: fewer than 3 games</i>
+  {%- endunless %}
+</p>
 
 <div>
   <div class="row">
     <div class="col-md-4">
       <div class="card p-3 text-center" style="position:sticky;top:80px">
-        <div class="mx-auto mb-2 d-flex align-items-center justify-content-center" style="width:96px;height:96px;border-radius:50%;background:var(--global-theme-color);color:#fff;font-size:2.4rem;font-weight:800">{{ p.initials }}</div>
-        <div class="fs-3 fw-bold">{{ p.average }}</div><small class="text-muted mb-2">average · form {{ p.form }}</small>
+        <div
+          class="mx-auto mb-2 d-flex align-items-center justify-content-center"
+          style="width:96px;height:96px;border-radius:50%;background:var(--global-theme-color);color:#fff;font-size:2.4rem;font-weight:800"
+        >
+          {{ p.initials }}
+        </div>
+        <div class="fs-3 fw-bold">{{ p.average }}</div>
+        <small class="text-muted mb-2">average · form {{ p.form }}</small>
         <table class="table table-sm small text-start mb-2">
-          <tr><td>Games</td><td>{{ p.games }}</td></tr><tr><td>High</td><td>{{ p.high }}</td></tr><tr><td>Wins</td><td>{{ p.wins }}</td></tr>
-          <tr><td>Strike rate</td><td>{{ p.strike_rate }}%</td></tr><tr><td>Spare conversion</td><td>{{ p.spare_conversion }}%</td></tr>
+          <tr>
+            <td>Games</td>
+            <td>{{ p.games }}</td>
+          </tr>
+          <tr>
+            <td>High</td>
+            <td>{{ p.high }}</td>
+          </tr>
+          <tr>
+            <td>Wins</td>
+            <td>{{ p.wins }}</td>
+          </tr>
+          <tr>
+            <td>Strike rate</td>
+            <td>{{ p.strike_rate }}%</td>
+          </tr>
+          <tr>
+            <td>Spare conversion</td>
+            <td>{{ p.spare_conversion }}%</td>
+          </tr>
         </table>
-        <small class="text-muted">Run {{ p.longest_run }} · splits {{ p.splits_converted }}/{{ p.splits_left }} · clean {{ p.clean_games }} · gutters {{ p.gutters }}</small>
+        <small class="text-muted"
+          >Run {{ p.longest_run }} · splits {{ p.splits_converted }}/{{ p.splits_left }} · clean {{ p.clean_games }} · gutters {{ p.gutters -}}
+        </small>
       </div>
     </div>
     <div class="col-md-8">
       <h6>Head to head</h6>
       <div class="d-flex flex-wrap mb-3" style="gap:.5rem">
-        {% for h in p.h2h %}<a href="{{ base }}{{ h.opp | downcase }}/" class="badge rounded-pill {% if h.w > h.l %}bg-success{% elsif h.w < h.l %}bg-danger{% else %}bg-secondary{% endif %}" style="font-size:.9rem;padding:.5em .9em">vs {{ h.opp }} {{ h.w }}–{{ h.l }}</a>{% endfor %}
+        {% for h in p.h2h -%}
+          <a
+            href="{{ base }}{{ h.opp | downcase }}/"
+            class="badge rounded-pill {% if h.w > h.l %}bg-success{% elsif h.w < h.l %}bg-danger{% else %}bg-secondary{% endif %}"
+            style="font-size:.9rem;padding:.5em .9em"
+            >vs {{ h.opp }}
+            {{ h.w }}–{{ h.l -}}
+          </a>
+        {%- endfor %}
       </div>
       <pre><code class="language-echarts">{{ trend }}</code></pre>
       <h6 class="mt-3">Games</h6>
       {% for g in p.history %}
         <a href="{{ base }}games/{{ g.code }}/" class="d-flex justify-content-between border-bottom py-1" style="text-decoration:none;color:inherit">
-          <span>{{ g.date }}</span><span>{% if g.winner %}🏆 {% endif %}{{ g.place }}</span><span class="fw-bold">{{ g.score }}</span></a>
+          <span>{{ g.date }}</span
+          ><span>
+            {%- if g.winner %}🏆 {% endif -%}
+            {{- g.place -}}</span
+          ><span class="fw-bold">{{ g.score }}</span></a
+        >
       {% endfor %}
     </div>
   </div>

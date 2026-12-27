@@ -1,914 +1,769 @@
 [
- {
-  "id": "BD",
-  "initials": "BD",
-  "games": 13,
-  "average": 140.6,
-  "form": 142.7,
-  "high": 175,
-  "wins": 6,
-  "strike_rate": 21,
-  "spare_conversion": 41,
-  "longest_run": 2,
-  "splits_left": 9,
-  "splits_converted": 0,
-  "clean_games": 0,
-  "gutters": 1,
-  "qualified": true,
-  "h2h": [
-   {
-    "opp": "MB",
-    "w": 5,
-    "l": 4
-   },
-   {
-    "opp": "TC",
-    "w": 4,
-    "l": 4
-   },
-   {
-    "opp": "SD",
-    "w": 6,
-    "l": 1
-   },
-   {
-    "opp": "JA",
-    "w": 2,
-    "l": 2
-   },
-   {
-    "opp": "NB",
-    "w": 2,
-    "l": 0
-   },
-   {
-    "opp": "AC",
-    "w": 1,
-    "l": 0
-   },
-   {
-    "opp": "EE",
-    "w": 1,
-    "l": 0
-   }
-  ],
-  "history": [
-   {
-    "code": "261222d",
-    "date": "2026-12-22",
-    "score": 140,
-    "place": "2nd of 2",
-    "winner": false
-   },
-   {
-    "code": "261222c",
-    "date": "2026-12-22",
-    "score": 135,
-    "place": "1st of 2",
-    "winner": true
-   },
-   {
-    "code": "261222b",
-    "date": "2026-12-22",
-    "score": 113,
-    "place": "2nd of 2",
-    "winner": false
-   },
-   {
-    "code": "261222a",
-    "date": "2026-12-22",
-    "score": 135,
-    "place": "2nd of 2",
-    "winner": false
-   },
-   {
-    "code": "261216c",
-    "date": "2026-12-16",
-    "score": 115,
-    "place": "4th of 4",
-    "winner": false
-   },
-   {
-    "code": "261216b",
-    "date": "2026-12-16",
-    "score": 151,
-    "place": "1st of 4",
-    "winner": true
-   },
-   {
-    "code": "261216a",
-    "date": "2026-12-16",
-    "score": 175,
-    "place": "1st of 4",
-    "winner": true
-   },
-   {
-    "code": "261002",
-    "date": "2026-10-02",
-    "score": 159,
-    "place": "1st of 2",
-    "winner": true
-   },
-   {
-    "code": "260503",
-    "date": "2026-05-03",
-    "score": 158,
-    "place": "1st of 4",
-    "winner": true
-   },
-   {
-    "code": "260103",
-    "date": "2026-01-03",
-    "score": 146,
-    "place": "3rd of 6",
-    "winner": false
-   },
-   {
-    "code": "220224",
-    "date": "2022-02-24",
-    "score": 132,
-    "place": "2nd of 3",
-    "winner": false
-   },
-   {
-    "code": "191227",
-    "date": "2019-12-27",
-    "score": 151,
-    "place": "1st of 5",
-    "winner": true
-   },
-   {
-    "code": "190101",
-    "date": "2019-01-01",
-    "score": 118,
-    "place": "3rd of 5",
-    "winner": false
-   }
-  ],
-  "trend": {
-   "dates": [
-    "2019-01-01",
-    "2019-12-27",
-    "2022-02-24",
-    "2026-01-03",
-    "2026-05-03",
-    "2026-10-02",
-    "2026-12-16",
-    "2026-12-16",
-    "2026-12-16",
-    "2026-12-22",
-    "2026-12-22",
-    "2026-12-22",
-    "2026-12-22"
-   ],
-   "scores": [
-    118,
-    151,
-    132,
-    146,
-    158,
-    159,
-    175,
-    151,
-    115,
-    135,
-    113,
-    135,
-    140
-   ],
-   "rolling": [
-    118.0,
-    134.5,
-    133.7,
-    136.8,
-    141.0,
-    149.2,
-    154.0,
-    157.8,
-    151.6,
-    147.0,
-    137.8,
-    129.8,
-    127.6
-   ]
+  {
+    "id": "BD",
+    "initials": "BD",
+    "games": 13,
+    "average": 140.6,
+    "form": 142.7,
+    "high": 175,
+    "wins": 6,
+    "strike_rate": 21,
+    "spare_conversion": 41,
+    "longest_run": 2,
+    "splits_left": 9,
+    "splits_converted": 0,
+    "clean_games": 0,
+    "gutters": 1,
+    "qualified": true,
+    "h2h": [
+      {
+        "opp": "MB",
+        "w": 5,
+        "l": 4
+      },
+      {
+        "opp": "TC",
+        "w": 4,
+        "l": 4
+      },
+      {
+        "opp": "SD",
+        "w": 6,
+        "l": 1
+      },
+      {
+        "opp": "JA",
+        "w": 2,
+        "l": 2
+      },
+      {
+        "opp": "NB",
+        "w": 2,
+        "l": 0
+      },
+      {
+        "opp": "AC",
+        "w": 1,
+        "l": 0
+      },
+      {
+        "opp": "EE",
+        "w": 1,
+        "l": 0
+      }
+    ],
+    "history": [
+      {
+        "code": "261222d",
+        "date": "2026-12-22",
+        "score": 140,
+        "place": "2nd of 2",
+        "winner": false
+      },
+      {
+        "code": "261222c",
+        "date": "2026-12-22",
+        "score": 135,
+        "place": "1st of 2",
+        "winner": true
+      },
+      {
+        "code": "261222b",
+        "date": "2026-12-22",
+        "score": 113,
+        "place": "2nd of 2",
+        "winner": false
+      },
+      {
+        "code": "261222a",
+        "date": "2026-12-22",
+        "score": 135,
+        "place": "2nd of 2",
+        "winner": false
+      },
+      {
+        "code": "261216c",
+        "date": "2026-12-16",
+        "score": 115,
+        "place": "4th of 4",
+        "winner": false
+      },
+      {
+        "code": "261216b",
+        "date": "2026-12-16",
+        "score": 151,
+        "place": "1st of 4",
+        "winner": true
+      },
+      {
+        "code": "261216a",
+        "date": "2026-12-16",
+        "score": 175,
+        "place": "1st of 4",
+        "winner": true
+      },
+      {
+        "code": "261002",
+        "date": "2026-10-02",
+        "score": 159,
+        "place": "1st of 2",
+        "winner": true
+      },
+      {
+        "code": "260503",
+        "date": "2026-05-03",
+        "score": 158,
+        "place": "1st of 4",
+        "winner": true
+      },
+      {
+        "code": "260103",
+        "date": "2026-01-03",
+        "score": 146,
+        "place": "3rd of 6",
+        "winner": false
+      },
+      {
+        "code": "220224",
+        "date": "2022-02-24",
+        "score": 132,
+        "place": "2nd of 3",
+        "winner": false
+      },
+      {
+        "code": "191227",
+        "date": "2019-12-27",
+        "score": 151,
+        "place": "1st of 5",
+        "winner": true
+      },
+      {
+        "code": "190101",
+        "date": "2019-01-01",
+        "score": 118,
+        "place": "3rd of 5",
+        "winner": false
+      }
+    ],
+    "trend": {
+      "dates": [
+        "2019-01-01",
+        "2019-12-27",
+        "2022-02-24",
+        "2026-01-03",
+        "2026-05-03",
+        "2026-10-02",
+        "2026-12-16",
+        "2026-12-16",
+        "2026-12-16",
+        "2026-12-22",
+        "2026-12-22",
+        "2026-12-22",
+        "2026-12-22"
+      ],
+      "scores": [118, 151, 132, 146, 158, 159, 175, 151, 115, 135, 113, 135, 140],
+      "rolling": [118.0, 134.5, 133.7, 136.8, 141.0, 149.2, 154.0, 157.8, 151.6, 147.0, 137.8, 129.8, 127.6]
+    }
+  },
+  {
+    "id": "JA",
+    "initials": "JA",
+    "games": 4,
+    "average": 136.2,
+    "form": 136.2,
+    "high": 150,
+    "wins": 1,
+    "strike_rate": 24,
+    "spare_conversion": 32,
+    "longest_run": 3,
+    "splits_left": 3,
+    "splits_converted": 1,
+    "clean_games": 0,
+    "gutters": 3,
+    "qualified": true,
+    "h2h": [
+      {
+        "opp": "BD",
+        "w": 2,
+        "l": 2
+      },
+      {
+        "opp": "MB",
+        "w": 2,
+        "l": 2
+      },
+      {
+        "opp": "SD",
+        "w": 3,
+        "l": 0
+      },
+      {
+        "opp": "AC",
+        "w": 1,
+        "l": 0
+      },
+      {
+        "opp": "EE",
+        "w": 1,
+        "l": 0
+      },
+      {
+        "opp": "NB",
+        "w": 1,
+        "l": 0
+      },
+      {
+        "opp": "TC",
+        "w": 1,
+        "l": 0
+      }
+    ],
+    "history": [
+      {
+        "code": "260103",
+        "date": "2026-01-03",
+        "score": 150,
+        "place": "2nd of 6",
+        "winner": false
+      },
+      {
+        "code": "220224",
+        "date": "2022-02-24",
+        "score": 111,
+        "place": "3rd of 3",
+        "winner": false
+      },
+      {
+        "code": "191227",
+        "date": "2019-12-27",
+        "score": 142,
+        "place": "2nd of 5",
+        "winner": false
+      },
+      {
+        "code": "190101",
+        "date": "2019-01-01",
+        "score": 142,
+        "place": "1st of 5",
+        "winner": true
+      }
+    ],
+    "trend": {
+      "dates": ["2019-01-01", "2019-12-27", "2022-02-24", "2026-01-03"],
+      "scores": [142, 142, 111, 150],
+      "rolling": [142.0, 142.0, 131.7, 136.2]
+    }
+  },
+  {
+    "id": "MB",
+    "initials": "MB",
+    "games": 9,
+    "average": 128.7,
+    "form": 128.7,
+    "high": 162,
+    "wins": 3,
+    "strike_rate": 16,
+    "spare_conversion": 38,
+    "longest_run": 2,
+    "splits_left": 9,
+    "splits_converted": 0,
+    "clean_games": 0,
+    "gutters": 1,
+    "qualified": true,
+    "h2h": [
+      {
+        "opp": "BD",
+        "w": 4,
+        "l": 5
+      },
+      {
+        "opp": "SD",
+        "w": 5,
+        "l": 2
+      },
+      {
+        "opp": "JA",
+        "w": 2,
+        "l": 2
+      },
+      {
+        "opp": "TC",
+        "w": 2,
+        "l": 2
+      },
+      {
+        "opp": "NB",
+        "w": 1,
+        "l": 1
+      },
+      {
+        "opp": "AC",
+        "w": 1,
+        "l": 0
+      },
+      {
+        "opp": "EE",
+        "w": 1,
+        "l": 0
+      }
+    ],
+    "history": [
+      {
+        "code": "261216c",
+        "date": "2026-12-16",
+        "score": 131,
+        "place": "1st of 4",
+        "winner": true
+      },
+      {
+        "code": "261216b",
+        "date": "2026-12-16",
+        "score": 105,
+        "place": "4th of 4",
+        "winner": false
+      },
+      {
+        "code": "261216a",
+        "date": "2026-12-16",
+        "score": 100,
+        "place": "4th of 4",
+        "winner": false
+      },
+      {
+        "code": "261002",
+        "date": "2026-10-02",
+        "score": 103,
+        "place": "2nd of 2",
+        "winner": false
+      },
+      {
+        "code": "260503",
+        "date": "2026-05-03",
+        "score": 135,
+        "place": "3rd of 4",
+        "winner": false
+      },
+      {
+        "code": "260103",
+        "date": "2026-01-03",
+        "score": 162,
+        "place": "1st of 6",
+        "winner": true
+      },
+      {
+        "code": "220224",
+        "date": "2022-02-24",
+        "score": 154,
+        "place": "1st of 3",
+        "winner": true
+      },
+      {
+        "code": "191227",
+        "date": "2019-12-27",
+        "score": 140,
+        "place": "3rd of 5",
+        "winner": false
+      },
+      {
+        "code": "190101",
+        "date": "2019-01-01",
+        "score": 128,
+        "place": "2nd of 5",
+        "winner": false
+      }
+    ],
+    "trend": {
+      "dates": ["2019-01-01", "2019-12-27", "2022-02-24", "2026-01-03", "2026-05-03", "2026-10-02", "2026-12-16", "2026-12-16", "2026-12-16"],
+      "scores": [128, 140, 154, 162, 135, 103, 100, 105, 131],
+      "rolling": [128.0, 134.0, 140.7, 146.0, 143.8, 138.8, 130.8, 121.0, 114.8]
+    }
+  },
+  {
+    "id": "TC",
+    "initials": "TC",
+    "games": 8,
+    "average": 128.1,
+    "form": 128.1,
+    "high": 163,
+    "wins": 3,
+    "strike_rate": 15,
+    "spare_conversion": 36,
+    "longest_run": 2,
+    "splits_left": 7,
+    "splits_converted": 1,
+    "clean_games": 0,
+    "gutters": 0,
+    "qualified": true,
+    "h2h": [
+      {
+        "opp": "BD",
+        "w": 4,
+        "l": 4
+      },
+      {
+        "opp": "MB",
+        "w": 2,
+        "l": 2
+      },
+      {
+        "opp": "SD",
+        "w": 3,
+        "l": 1
+      },
+      {
+        "opp": "JA",
+        "w": 0,
+        "l": 1
+      },
+      {
+        "opp": "NB",
+        "w": 1,
+        "l": 0
+      }
+    ],
+    "history": [
+      {
+        "code": "261222d",
+        "date": "2026-12-22",
+        "score": 147,
+        "place": "1st of 2",
+        "winner": true
+      },
+      {
+        "code": "261222c",
+        "date": "2026-12-22",
+        "score": 108,
+        "place": "2nd of 2",
+        "winner": false
+      },
+      {
+        "code": "261222b",
+        "date": "2026-12-22",
+        "score": 163,
+        "place": "1st of 2",
+        "winner": true
+      },
+      {
+        "code": "261222a",
+        "date": "2026-12-22",
+        "score": 140,
+        "place": "1st of 2",
+        "winner": true
+      },
+      {
+        "code": "261216c",
+        "date": "2026-12-16",
+        "score": 117,
+        "place": "3rd of 4",
+        "winner": false
+      },
+      {
+        "code": "261216b",
+        "date": "2026-12-16",
+        "score": 110,
+        "place": "2nd of 4",
+        "winner": false
+      },
+      {
+        "code": "261216a",
+        "date": "2026-12-16",
+        "score": 128,
+        "place": "2nd of 4",
+        "winner": false
+      },
+      {
+        "code": "260103",
+        "date": "2026-01-03",
+        "score": 112,
+        "place": "4th of 6",
+        "winner": false
+      }
+    ],
+    "trend": {
+      "dates": ["2026-01-03", "2026-12-16", "2026-12-16", "2026-12-16", "2026-12-22", "2026-12-22", "2026-12-22", "2026-12-22"],
+      "scores": [112, 128, 110, 117, 140, 163, 108, 147],
+      "rolling": [112.0, 120.0, 116.7, 116.8, 121.4, 131.6, 127.6, 135.0]
+    }
+  },
+  {
+    "id": "SD",
+    "initials": "SD",
+    "games": 7,
+    "average": 106.7,
+    "form": 106.7,
+    "high": 124,
+    "wins": 0,
+    "strike_rate": 14,
+    "spare_conversion": 19,
+    "longest_run": 1,
+    "splits_left": 2,
+    "splits_converted": 0,
+    "clean_games": 0,
+    "gutters": 5,
+    "qualified": true,
+    "h2h": [
+      {
+        "opp": "BD",
+        "w": 1,
+        "l": 6
+      },
+      {
+        "opp": "MB",
+        "w": 2,
+        "l": 5
+      },
+      {
+        "opp": "TC",
+        "w": 1,
+        "l": 3
+      },
+      {
+        "opp": "JA",
+        "w": 0,
+        "l": 3
+      },
+      {
+        "opp": "AC",
+        "w": 1,
+        "l": 0
+      },
+      {
+        "opp": "EE",
+        "w": 0,
+        "l": 1
+      },
+      {
+        "opp": "NB",
+        "w": 0,
+        "l": 1
+      }
+    ],
+    "history": [
+      {
+        "code": "261216c",
+        "date": "2026-12-16",
+        "score": 118,
+        "place": "2nd of 4",
+        "winner": false
+      },
+      {
+        "code": "261216b",
+        "date": "2026-12-16",
+        "score": 109,
+        "place": "3rd of 4",
+        "winner": false
+      },
+      {
+        "code": "261216a",
+        "date": "2026-12-16",
+        "score": 106,
+        "place": "3rd of 4",
+        "winner": false
+      },
+      {
+        "code": "260503",
+        "date": "2026-05-03",
+        "score": 124,
+        "place": "4th of 4",
+        "winner": false
+      },
+      {
+        "code": "260103",
+        "date": "2026-01-03",
+        "score": 88,
+        "place": "5th of 6",
+        "winner": false
+      },
+      {
+        "code": "191227",
+        "date": "2019-12-27",
+        "score": 97,
+        "place": "5th of 5",
+        "winner": false
+      },
+      {
+        "code": "190101",
+        "date": "2019-01-01",
+        "score": 105,
+        "place": "4th of 5",
+        "winner": false
+      }
+    ],
+    "trend": {
+      "dates": ["2019-01-01", "2019-12-27", "2026-01-03", "2026-05-03", "2026-12-16", "2026-12-16", "2026-12-16"],
+      "scores": [105, 97, 88, 124, 106, 109, 118],
+      "rolling": [105.0, 101.0, 96.7, 103.5, 104.0, 104.8, 109.0]
+    }
+  },
+  {
+    "id": "EE",
+    "initials": "EE",
+    "games": 1,
+    "average": 128.0,
+    "form": 128.0,
+    "high": 128,
+    "wins": 0,
+    "strike_rate": 0,
+    "spare_conversion": 70,
+    "longest_run": 0,
+    "splits_left": 1,
+    "splits_converted": 0,
+    "clean_games": 0,
+    "gutters": 1,
+    "qualified": false,
+    "h2h": [
+      {
+        "opp": "BD",
+        "w": 0,
+        "l": 1
+      },
+      {
+        "opp": "JA",
+        "w": 0,
+        "l": 1
+      },
+      {
+        "opp": "MB",
+        "w": 0,
+        "l": 1
+      },
+      {
+        "opp": "SD",
+        "w": 1,
+        "l": 0
+      }
+    ],
+    "history": [
+      {
+        "code": "191227",
+        "date": "2019-12-27",
+        "score": 128,
+        "place": "4th of 5",
+        "winner": false
+      }
+    ],
+    "trend": {
+      "dates": ["2019-12-27"],
+      "scores": [128],
+      "rolling": [128.0]
+    }
+  },
+  {
+    "id": "NB",
+    "initials": "NB",
+    "games": 2,
+    "average": 113.5,
+    "form": 113.5,
+    "high": 139,
+    "wins": 0,
+    "strike_rate": 5,
+    "spare_conversion": 37,
+    "longest_run": 1,
+    "splits_left": 0,
+    "splits_converted": 0,
+    "clean_games": 0,
+    "gutters": 2,
+    "qualified": false,
+    "h2h": [
+      {
+        "opp": "BD",
+        "w": 0,
+        "l": 2
+      },
+      {
+        "opp": "MB",
+        "w": 1,
+        "l": 1
+      },
+      {
+        "opp": "JA",
+        "w": 0,
+        "l": 1
+      },
+      {
+        "opp": "SD",
+        "w": 1,
+        "l": 0
+      },
+      {
+        "opp": "TC",
+        "w": 0,
+        "l": 1
+      }
+    ],
+    "history": [
+      {
+        "code": "260503",
+        "date": "2026-05-03",
+        "score": 139,
+        "place": "2nd of 4",
+        "winner": false
+      },
+      {
+        "code": "260103",
+        "date": "2026-01-03",
+        "score": 88,
+        "place": "5th of 6",
+        "winner": false
+      }
+    ],
+    "trend": {
+      "dates": ["2026-01-03", "2026-05-03"],
+      "scores": [88, 139],
+      "rolling": [88.0, 113.5]
+    }
+  },
+  {
+    "id": "AC",
+    "initials": "AC",
+    "games": 1,
+    "average": 80.0,
+    "form": 80.0,
+    "high": 80,
+    "wins": 0,
+    "strike_rate": 0,
+    "spare_conversion": 0,
+    "longest_run": 0,
+    "splits_left": 1,
+    "splits_converted": 0,
+    "clean_games": 0,
+    "gutters": 0,
+    "qualified": false,
+    "h2h": [
+      {
+        "opp": "BD",
+        "w": 0,
+        "l": 1
+      },
+      {
+        "opp": "JA",
+        "w": 0,
+        "l": 1
+      },
+      {
+        "opp": "MB",
+        "w": 0,
+        "l": 1
+      },
+      {
+        "opp": "SD",
+        "w": 0,
+        "l": 1
+      }
+    ],
+    "history": [
+      {
+        "code": "190101",
+        "date": "2019-01-01",
+        "score": 80,
+        "place": "5th of 5",
+        "winner": false
+      }
+    ],
+    "trend": {
+      "dates": ["2019-01-01"],
+      "scores": [80],
+      "rolling": [80.0]
+    }
   }
- },
- {
-  "id": "JA",
-  "initials": "JA",
-  "games": 4,
-  "average": 136.2,
-  "form": 136.2,
-  "high": 150,
-  "wins": 1,
-  "strike_rate": 24,
-  "spare_conversion": 32,
-  "longest_run": 3,
-  "splits_left": 3,
-  "splits_converted": 1,
-  "clean_games": 0,
-  "gutters": 3,
-  "qualified": true,
-  "h2h": [
-   {
-    "opp": "BD",
-    "w": 2,
-    "l": 2
-   },
-   {
-    "opp": "MB",
-    "w": 2,
-    "l": 2
-   },
-   {
-    "opp": "SD",
-    "w": 3,
-    "l": 0
-   },
-   {
-    "opp": "AC",
-    "w": 1,
-    "l": 0
-   },
-   {
-    "opp": "EE",
-    "w": 1,
-    "l": 0
-   },
-   {
-    "opp": "NB",
-    "w": 1,
-    "l": 0
-   },
-   {
-    "opp": "TC",
-    "w": 1,
-    "l": 0
-   }
-  ],
-  "history": [
-   {
-    "code": "260103",
-    "date": "2026-01-03",
-    "score": 150,
-    "place": "2nd of 6",
-    "winner": false
-   },
-   {
-    "code": "220224",
-    "date": "2022-02-24",
-    "score": 111,
-    "place": "3rd of 3",
-    "winner": false
-   },
-   {
-    "code": "191227",
-    "date": "2019-12-27",
-    "score": 142,
-    "place": "2nd of 5",
-    "winner": false
-   },
-   {
-    "code": "190101",
-    "date": "2019-01-01",
-    "score": 142,
-    "place": "1st of 5",
-    "winner": true
-   }
-  ],
-  "trend": {
-   "dates": [
-    "2019-01-01",
-    "2019-12-27",
-    "2022-02-24",
-    "2026-01-03"
-   ],
-   "scores": [
-    142,
-    142,
-    111,
-    150
-   ],
-   "rolling": [
-    142.0,
-    142.0,
-    131.7,
-    136.2
-   ]
-  }
- },
- {
-  "id": "MB",
-  "initials": "MB",
-  "games": 9,
-  "average": 128.7,
-  "form": 128.7,
-  "high": 162,
-  "wins": 3,
-  "strike_rate": 16,
-  "spare_conversion": 38,
-  "longest_run": 2,
-  "splits_left": 9,
-  "splits_converted": 0,
-  "clean_games": 0,
-  "gutters": 1,
-  "qualified": true,
-  "h2h": [
-   {
-    "opp": "BD",
-    "w": 4,
-    "l": 5
-   },
-   {
-    "opp": "SD",
-    "w": 5,
-    "l": 2
-   },
-   {
-    "opp": "JA",
-    "w": 2,
-    "l": 2
-   },
-   {
-    "opp": "TC",
-    "w": 2,
-    "l": 2
-   },
-   {
-    "opp": "NB",
-    "w": 1,
-    "l": 1
-   },
-   {
-    "opp": "AC",
-    "w": 1,
-    "l": 0
-   },
-   {
-    "opp": "EE",
-    "w": 1,
-    "l": 0
-   }
-  ],
-  "history": [
-   {
-    "code": "261216c",
-    "date": "2026-12-16",
-    "score": 131,
-    "place": "1st of 4",
-    "winner": true
-   },
-   {
-    "code": "261216b",
-    "date": "2026-12-16",
-    "score": 105,
-    "place": "4th of 4",
-    "winner": false
-   },
-   {
-    "code": "261216a",
-    "date": "2026-12-16",
-    "score": 100,
-    "place": "4th of 4",
-    "winner": false
-   },
-   {
-    "code": "261002",
-    "date": "2026-10-02",
-    "score": 103,
-    "place": "2nd of 2",
-    "winner": false
-   },
-   {
-    "code": "260503",
-    "date": "2026-05-03",
-    "score": 135,
-    "place": "3rd of 4",
-    "winner": false
-   },
-   {
-    "code": "260103",
-    "date": "2026-01-03",
-    "score": 162,
-    "place": "1st of 6",
-    "winner": true
-   },
-   {
-    "code": "220224",
-    "date": "2022-02-24",
-    "score": 154,
-    "place": "1st of 3",
-    "winner": true
-   },
-   {
-    "code": "191227",
-    "date": "2019-12-27",
-    "score": 140,
-    "place": "3rd of 5",
-    "winner": false
-   },
-   {
-    "code": "190101",
-    "date": "2019-01-01",
-    "score": 128,
-    "place": "2nd of 5",
-    "winner": false
-   }
-  ],
-  "trend": {
-   "dates": [
-    "2019-01-01",
-    "2019-12-27",
-    "2022-02-24",
-    "2026-01-03",
-    "2026-05-03",
-    "2026-10-02",
-    "2026-12-16",
-    "2026-12-16",
-    "2026-12-16"
-   ],
-   "scores": [
-    128,
-    140,
-    154,
-    162,
-    135,
-    103,
-    100,
-    105,
-    131
-   ],
-   "rolling": [
-    128.0,
-    134.0,
-    140.7,
-    146.0,
-    143.8,
-    138.8,
-    130.8,
-    121.0,
-    114.8
-   ]
-  }
- },
- {
-  "id": "TC",
-  "initials": "TC",
-  "games": 8,
-  "average": 128.1,
-  "form": 128.1,
-  "high": 163,
-  "wins": 3,
-  "strike_rate": 15,
-  "spare_conversion": 36,
-  "longest_run": 2,
-  "splits_left": 7,
-  "splits_converted": 1,
-  "clean_games": 0,
-  "gutters": 0,
-  "qualified": true,
-  "h2h": [
-   {
-    "opp": "BD",
-    "w": 4,
-    "l": 4
-   },
-   {
-    "opp": "MB",
-    "w": 2,
-    "l": 2
-   },
-   {
-    "opp": "SD",
-    "w": 3,
-    "l": 1
-   },
-   {
-    "opp": "JA",
-    "w": 0,
-    "l": 1
-   },
-   {
-    "opp": "NB",
-    "w": 1,
-    "l": 0
-   }
-  ],
-  "history": [
-   {
-    "code": "261222d",
-    "date": "2026-12-22",
-    "score": 147,
-    "place": "1st of 2",
-    "winner": true
-   },
-   {
-    "code": "261222c",
-    "date": "2026-12-22",
-    "score": 108,
-    "place": "2nd of 2",
-    "winner": false
-   },
-   {
-    "code": "261222b",
-    "date": "2026-12-22",
-    "score": 163,
-    "place": "1st of 2",
-    "winner": true
-   },
-   {
-    "code": "261222a",
-    "date": "2026-12-22",
-    "score": 140,
-    "place": "1st of 2",
-    "winner": true
-   },
-   {
-    "code": "261216c",
-    "date": "2026-12-16",
-    "score": 117,
-    "place": "3rd of 4",
-    "winner": false
-   },
-   {
-    "code": "261216b",
-    "date": "2026-12-16",
-    "score": 110,
-    "place": "2nd of 4",
-    "winner": false
-   },
-   {
-    "code": "261216a",
-    "date": "2026-12-16",
-    "score": 128,
-    "place": "2nd of 4",
-    "winner": false
-   },
-   {
-    "code": "260103",
-    "date": "2026-01-03",
-    "score": 112,
-    "place": "4th of 6",
-    "winner": false
-   }
-  ],
-  "trend": {
-   "dates": [
-    "2026-01-03",
-    "2026-12-16",
-    "2026-12-16",
-    "2026-12-16",
-    "2026-12-22",
-    "2026-12-22",
-    "2026-12-22",
-    "2026-12-22"
-   ],
-   "scores": [
-    112,
-    128,
-    110,
-    117,
-    140,
-    163,
-    108,
-    147
-   ],
-   "rolling": [
-    112.0,
-    120.0,
-    116.7,
-    116.8,
-    121.4,
-    131.6,
-    127.6,
-    135.0
-   ]
-  }
- },
- {
-  "id": "SD",
-  "initials": "SD",
-  "games": 7,
-  "average": 106.7,
-  "form": 106.7,
-  "high": 124,
-  "wins": 0,
-  "strike_rate": 14,
-  "spare_conversion": 19,
-  "longest_run": 1,
-  "splits_left": 2,
-  "splits_converted": 0,
-  "clean_games": 0,
-  "gutters": 5,
-  "qualified": true,
-  "h2h": [
-   {
-    "opp": "BD",
-    "w": 1,
-    "l": 6
-   },
-   {
-    "opp": "MB",
-    "w": 2,
-    "l": 5
-   },
-   {
-    "opp": "TC",
-    "w": 1,
-    "l": 3
-   },
-   {
-    "opp": "JA",
-    "w": 0,
-    "l": 3
-   },
-   {
-    "opp": "AC",
-    "w": 1,
-    "l": 0
-   },
-   {
-    "opp": "EE",
-    "w": 0,
-    "l": 1
-   },
-   {
-    "opp": "NB",
-    "w": 0,
-    "l": 1
-   }
-  ],
-  "history": [
-   {
-    "code": "261216c",
-    "date": "2026-12-16",
-    "score": 118,
-    "place": "2nd of 4",
-    "winner": false
-   },
-   {
-    "code": "261216b",
-    "date": "2026-12-16",
-    "score": 109,
-    "place": "3rd of 4",
-    "winner": false
-   },
-   {
-    "code": "261216a",
-    "date": "2026-12-16",
-    "score": 106,
-    "place": "3rd of 4",
-    "winner": false
-   },
-   {
-    "code": "260503",
-    "date": "2026-05-03",
-    "score": 124,
-    "place": "4th of 4",
-    "winner": false
-   },
-   {
-    "code": "260103",
-    "date": "2026-01-03",
-    "score": 88,
-    "place": "5th of 6",
-    "winner": false
-   },
-   {
-    "code": "191227",
-    "date": "2019-12-27",
-    "score": 97,
-    "place": "5th of 5",
-    "winner": false
-   },
-   {
-    "code": "190101",
-    "date": "2019-01-01",
-    "score": 105,
-    "place": "4th of 5",
-    "winner": false
-   }
-  ],
-  "trend": {
-   "dates": [
-    "2019-01-01",
-    "2019-12-27",
-    "2026-01-03",
-    "2026-05-03",
-    "2026-12-16",
-    "2026-12-16",
-    "2026-12-16"
-   ],
-   "scores": [
-    105,
-    97,
-    88,
-    124,
-    106,
-    109,
-    118
-   ],
-   "rolling": [
-    105.0,
-    101.0,
-    96.7,
-    103.5,
-    104.0,
-    104.8,
-    109.0
-   ]
-  }
- },
- {
-  "id": "EE",
-  "initials": "EE",
-  "games": 1,
-  "average": 128.0,
-  "form": 128.0,
-  "high": 128,
-  "wins": 0,
-  "strike_rate": 0,
-  "spare_conversion": 70,
-  "longest_run": 0,
-  "splits_left": 1,
-  "splits_converted": 0,
-  "clean_games": 0,
-  "gutters": 1,
-  "qualified": false,
-  "h2h": [
-   {
-    "opp": "BD",
-    "w": 0,
-    "l": 1
-   },
-   {
-    "opp": "JA",
-    "w": 0,
-    "l": 1
-   },
-   {
-    "opp": "MB",
-    "w": 0,
-    "l": 1
-   },
-   {
-    "opp": "SD",
-    "w": 1,
-    "l": 0
-   }
-  ],
-  "history": [
-   {
-    "code": "191227",
-    "date": "2019-12-27",
-    "score": 128,
-    "place": "4th of 5",
-    "winner": false
-   }
-  ],
-  "trend": {
-   "dates": [
-    "2019-12-27"
-   ],
-   "scores": [
-    128
-   ],
-   "rolling": [
-    128.0
-   ]
-  }
- },
- {
-  "id": "NB",
-  "initials": "NB",
-  "games": 2,
-  "average": 113.5,
-  "form": 113.5,
-  "high": 139,
-  "wins": 0,
-  "strike_rate": 5,
-  "spare_conversion": 37,
-  "longest_run": 1,
-  "splits_left": 0,
-  "splits_converted": 0,
-  "clean_games": 0,
-  "gutters": 2,
-  "qualified": false,
-  "h2h": [
-   {
-    "opp": "BD",
-    "w": 0,
-    "l": 2
-   },
-   {
-    "opp": "MB",
-    "w": 1,
-    "l": 1
-   },
-   {
-    "opp": "JA",
-    "w": 0,
-    "l": 1
-   },
-   {
-    "opp": "SD",
-    "w": 1,
-    "l": 0
-   },
-   {
-    "opp": "TC",
-    "w": 0,
-    "l": 1
-   }
-  ],
-  "history": [
-   {
-    "code": "260503",
-    "date": "2026-05-03",
-    "score": 139,
-    "place": "2nd of 4",
-    "winner": false
-   },
-   {
-    "code": "260103",
-    "date": "2026-01-03",
-    "score": 88,
-    "place": "5th of 6",
-    "winner": false
-   }
-  ],
-  "trend": {
-   "dates": [
-    "2026-01-03",
-    "2026-05-03"
-   ],
-   "scores": [
-    88,
-    139
-   ],
-   "rolling": [
-    88.0,
-    113.5
-   ]
-  }
- },
- {
-  "id": "AC",
-  "initials": "AC",
-  "games": 1,
-  "average": 80.0,
-  "form": 80.0,
-  "high": 80,
-  "wins": 0,
-  "strike_rate": 0,
-  "spare_conversion": 0,
-  "longest_run": 0,
-  "splits_left": 1,
-  "splits_converted": 0,
-  "clean_games": 0,
-  "gutters": 0,
-  "qualified": false,
-  "h2h": [
-   {
-    "opp": "BD",
-    "w": 0,
-    "l": 1
-   },
-   {
-    "opp": "JA",
-    "w": 0,
-    "l": 1
-   },
-   {
-    "opp": "MB",
-    "w": 0,
-    "l": 1
-   },
-   {
-    "opp": "SD",
-    "w": 0,
-    "l": 1
-   }
-  ],
-  "history": [
-   {
-    "code": "190101",
-    "date": "2019-01-01",
-    "score": 80,
-    "place": "5th of 5",
-    "winner": false
-   }
-  ],
-  "trend": {
-   "dates": [
-    "2019-01-01"
-   ],
-   "scores": [
-    80
-   ],
-   "rolling": [
-    80.0
-   ]
-  }
- }
 ]
