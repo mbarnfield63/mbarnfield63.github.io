@@ -1,0 +1,24 @@
+---
+layout: page
+---
+{% assign g = page.game %}
+<style>.bowling-winner td, .bowling-winner td *, .bowling-winner a { color: #000 !important; }</style>
+{% assign base = '/bowling/' | relative_url %}
+<p><a href="{{ base }}">&larr; All bowling</a> · {{ g.label }} · {{ g.venue }}{% if g.lane %} · lane {{ g.lane }}{% endif %} · {{ g.game_in_night }}</p>
+<div style="overflow-x:auto">
+<table class="table table-bordered table-sm text-center" style="min-width:640px">
+  <thead><tr><th class="text-start">Player</th>{% for i in (1..10) %}<th>{{ i }}</th>{% endfor %}<th>Total</th></tr></thead>
+  <tbody>
+  {% for p in g.players %}
+    <tr {% if p.winner %}class="table-warning bowling-winner"{% endif %}>
+      <td class="text-start"><a href="{{ base }}{{ p.id | downcase }}/"><b>{{ p.initials }}</b></a>{% if p.winner %} 🏆{% endif %}</td>
+      {% for m in p.marks %}{% assign f = forloop.index %}
+        <td><div class="d-flex justify-content-center" style="gap:.35em;font-family:monospace">{% assign chars = m | split: "" %}{% for c in chars %}{% capture key %}{{ f }}.{{ forloop.index }}{% endcapture %}<span style="display:inline-block;min-width:1.1em;{% if p.splits contains key %}border:1.5px solid #d33;border-radius:50%;{% endif %}">{{ c }}</span>{% endfor %}</div><small class="text-muted">{{ p.running[forloop.index0] }}</small></td>
+      {% endfor %}
+      <td class="fw-bold fs-5">{{ p.score }}</td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+<p>{% if g.prev %}<a href="{{ base }}games/{{ g.prev }}/">&larr; previous game</a>{% endif %}{% if g.prev and g.next %} · {% endif %}{% if g.next %}<a href="{{ base }}games/{{ g.next }}/">next game &rarr;</a>{% endif %}</p>

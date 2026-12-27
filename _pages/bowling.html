@@ -1,0 +1,40 @@
+---
+layout: page
+title: bowling
+permalink: /bowling/
+description: Scores and stats from our bowling nights.
+nav: true
+nav_order: 7
+---
+{% assign s = site.data.bowling.summary %}
+{% assign rec = s.records %}
+
+<div>
+  <p class="text-muted">{{ s.games_total }} games bowled.</p>
+  <h4>Leaderboard</h4>
+  <table class="table table-sm table-hover">
+    <thead><tr><th>#</th><th>Player</th><th>Games</th><th>Average</th><th>Form</th><th>High</th><th>Strike %</th></tr></thead>
+    <tbody>
+    {% assign rank = 0 %}
+    {% for p in s.leaderboard %}{% if p.qualified %}{% assign rank = rank | plus: 1 %}
+      <tr><td>{{ rank }}</td><td><a href="{{ '/bowling/' | append: p.id | downcase | append: '/' | relative_url }}"><b>{{ p.initials }}</b></a></td><td>{{ p.games }}</td><td>{{ p.average }}</td><td>{{ p.form }}</td><td>{{ p.high }}</td><td>{{ p.strike_rate }}</td></tr>
+    {% endif %}{% endfor %}
+    </tbody>
+  </table>
+  <p class="text-muted small">Provisional (fewer than 3 games):
+  {% for p in s.leaderboard %}{% unless p.qualified %}<a href="{{ '/bowling/' | append: p.id | downcase | append: '/' | relative_url }}">{{ p.initials }}</a> ({{ p.games }}, avg {{ p.average }}){% unless forloop.last %}, {% endunless %}{% endunless %}{% endfor %}</p>
+
+  <h4 class="mt-4">Records</h4>
+  <div class="row text-center">
+    <div class="col-6 col-md-3 mb-3"><div class="card p-2 h-100"><small class="text-muted">High game</small><div class="fs-4 fw-bold">{{ rec.high_game.value }}</div><small>{{ rec.high_game.id }} · <a href="{{ '/bowling/games/' | append: rec.high_game.code | append: '/' | relative_url }}">{{ rec.high_game.code }}</a></small></div></div>
+    <div class="col-6 col-md-3 mb-3"><div class="card p-2 h-100"><small class="text-muted">Longest strike run</small><div class="fs-4 fw-bold">{{ rec.longest_run.value }}</div><small>{{ rec.longest_run.id }} · <a href="{{ '/bowling/games/' | append: rec.longest_run.code | append: '/' | relative_url }}">{{ rec.longest_run.code }}</a></small></div></div>
+    <div class="col-6 col-md-3 mb-3"><div class="card p-2 h-100"><small class="text-muted">Most strikes in a game</small><div class="fs-4 fw-bold">{{ rec.most_strikes.value }}</div><small>{{ rec.most_strikes.id }} · <a href="{{ '/bowling/games/' | append: rec.most_strikes.code | append: '/' | relative_url }}">{{ rec.most_strikes.code }}</a></small></div></div>
+    <div class="col-6 col-md-3 mb-3"><div class="card p-2 h-100"><small class="text-muted">Best night total</small><div class="fs-4 fw-bold">{{ rec.best_night.value }}</div><small>{{ rec.best_night.id }} · {{ rec.best_night.date }}</small></div></div>
+  </div>
+
+  <h4 class="mt-4">Recent nights</h4>
+  {% for n in s.nights %}
+    <p class="mb-1"><b>{{ n.label }}</b> <span class="text-muted">· {{ n.venue }}</span></p>
+    <ul class="mb-3">{% for g in n.games %}<li><a href="{{ '/bowling/games/' | append: g.code | append: '/' | relative_url }}">Game {{ forloop.index }}</a>: {{ g.winner }} won with {{ g.top }} ({{ g.players }} players)</li>{% endfor %}</ul>
+  {% endfor %}
+</div>
