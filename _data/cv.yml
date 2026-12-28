@@ -176,6 +176,20 @@ cv:
         date: In review
         summary: "Co-author."
 
+      - title: "Empirical Rovibrational Energy Levels of Carbonyl Sulfide and Minor Isotopologues"
+        authors:
+          - C.R. Sallusti
+          - "**M.G. Barnfield**"
+          - S.Y.P. Lun
+          - H. Tang
+          - K. Hasan
+          - A. Zhu
+          - S.N. Yurchenko
+          - J. Tennyson
+        journal: Journal of Molecular Spectroscopy
+        date: In review
+        summary: "Co-author. Updated MARVEL energy levels for OCS and spectroscopic networks for five minor isotopologues."
+
     Projects:
       - name: AI Toolkit
         date: 2026

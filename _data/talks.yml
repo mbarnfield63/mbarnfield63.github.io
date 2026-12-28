@@ -1,4 +1,11 @@
 # Talks listed at the bottom of the publications page, newest first.
+- title: New Agentic Pipelines in the ExoMol project
+  url: /news/ariel_mlwg_2026/
+  badge: ESA
+  event: European Space Agency, Machine Learning Working Group, Ariel Space Telescope Mission
+  kind: Contributed talk
+  date: 9 Dec 2026
+  year: 2026
 - title: "Working with agents: a PhD pipeline, a personal vault, and (too much) Claude"
   url: /toolkit/talks/2026-11-llm-discussion/
   badge: UCL
