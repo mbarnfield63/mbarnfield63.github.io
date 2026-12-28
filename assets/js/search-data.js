@@ -90,6 +90,11 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/llm_discussion_2026/";
+            },},{id: "news-talk-new-agentic-pipelines-in-the-exomol-project-esa-ariel-machine-learning-working-group",
+          title: 'Talk: New agentic pipelines in the ExoMol project (ESA Ariel Machine Learning Working...',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/ariel_mlwg_2026/";
             },},{id: "projects-machine-learning-isotope-shifts",
           title: 'Machine learning isotope shifts',
           description: "Neural network corrections to the energy levels of rare isotopic molecules. Published in the Journal of Molecular Spectroscopy (2026).",
