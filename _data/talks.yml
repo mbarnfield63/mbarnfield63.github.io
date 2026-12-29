@@ -1,22 +1,26 @@
 # Talks listed at the bottom of the publications page, newest first.
+# Every talk has both: event (first line) and location, the host or conference and place (second line).
 - title: New Agentic Pipelines in the ExoMol project
   url: /news/ariel_mlwg_2026/
   badge: ESA
-  event: European Space Agency, Machine Learning Working Group, Ariel Space Telescope Mission
+  event: Machine Learning Working Group Meeting, Ariel Space Telescope Mission
+  location: European Space Agency
   kind: Contributed talk
   date: 9 Dec 2026
   year: 2026
 - title: "Working with agents: a PhD pipeline, a personal vault, and (too much) Claude"
   url: /toolkit/talks/2026-11-llm-discussion/
   badge: UCL
-  event: LLM Discussion Series, UCL Astronomy, London
+  event: LLM Discussion Series
+  location: UCL Astronomy, London
   kind: Internal talk
   date: 17 Nov 2026
   year: 2026
 - title: Machine Learning for Isotopologue Extrapolation in the ExoMol Project
   url: /news/hrms_2026/
   badge: HRMS
-  event: (Exo)planetary Atmospheres mini-symposium, HRMS 2026, Prague
+  event: (Exo)planetary Atmospheres mini-symposium
+  location: HRMS 2026, Prague
   kind: Contributed conference talk
   date: 31 Aug 2026
   year: 2026

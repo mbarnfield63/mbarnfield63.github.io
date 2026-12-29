@@ -34,6 +34,7 @@ nav_order: 2
         <div class="col-sm-8">
           <div class="title"><a href="{{ talk.url | relative_url }}">{{ talk.title }}</a></div>
           <div class="author">{{ talk.event }}</div>
+          <div class="author">{{ talk.location }}</div>
           <div class="periodical"><em>{{ talk.kind }}</em>, {{ talk.date }}</div>
         </div>
       </div>
