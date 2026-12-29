@@ -12,3 +12,5 @@ _scripts/*
 _data/citations.yml
 # Ignore Garmin data YAML written by bin/update_garmin_activities.py (PyYAML style)
 _data/garmin_activities.yml
+# Ignore bowling data written by publish.sh in the Bowling repo (json.dumps style)
+_data/bowling/
